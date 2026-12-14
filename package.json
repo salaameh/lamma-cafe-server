@@ -1,0 +1,1 @@
+{"name":"lamma-cafe-server","version":"1.0.0","private":true,"description":"سيرفر منصة لمة كافي المركزي","main":"src/server.js","scripts":{"start":"node src/server.js","test":"node test/api.test.js"},"engines":{"node":">=22.5"}}

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: lamma
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: OWNER_PASSWORD
+        generateValue: true
+      - key: MANAGER_PASSWORD
+        generateValue: true
+      - key: DB_PATH
+        value: /tmp/lamma.db
